@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ahmed Assen Muhie – Deputy Director of Energy and Infrastructure, Advisory Board Member at GCATRED, Economic Leader based in Addis Ababa, Ethiopia.">
+<meta name="keywords" content="Ahmed Assen Muhie, GCATRED, Ethiopia, energy, infrastructure, deputy director, economic advisory, investment, Africa trade">
+<title>Ahmed Assen Muhie | Deputy Director of Energy & Infrastructure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ── Token System ─────────────────────────────────────────────────── */
+  :root {
+    --gold:      #C9A84C;
+    --gold-lt:   #E8C87A;
+    --deep:      #0D1B2A;
+    --slate:     #1E2D3D;
+    --muted:     #4A6274;
+    --subtle:    #8FA3B1;
+    --cream:     #F5F0E8;
+    --white:     #FFFFFF;
+    --surface:   #FAFAF8;
+    --border:    rgba(201,168,76,0.18);
+    --shadow:    0 8px 40px rgba(13,27,42,0.10);
+    --radius:    4px;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body:    'Inter', system-ui, sans-serif;
+    --transition: 0.35s cubic-bezier(0.4,0,0.2,1);
+  }
+  [data-theme="dark"] {
+    --deep:    #E8DCC8;
+    --slate:   #C9BCAB;
+    --muted:   #A09080;
+    --subtle:  #6B5C4E;
+    --cream:   #181310;
+    --white:   #1E1712;
+    --surface: #231D18;
+    --border:  rgba(201,168,76,0.22);
+    --shadow:  0 8px 40px rgba(0,0,0,0.45);
+  }
+
+  /* ── Reset ────────────────────────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--deep);
+    line-height: 1.7;
+    transition: background var(--transition), color var(--transition);
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--gold); text-decoration: none; transition: color var(--transition); }
+  a:hover { color: var(--gold-lt); }
+  ::selection { background: var(--gold); color: var(--white); }
+
+  /* ── Utility ──────────────────────────────────────────────────────── */
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  .tag {
+    display: inline-block; font-size: 0.72rem; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold); border-bottom: 1px solid var(--gold);
+    padding-bottom: 2px; margin-bottom: 14px;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600; line-height: 1.15;
+    color: var(--deep); margin-bottom: 12px;
+  }
+  .section-sub { color: var(--muted); font-size: 1.05rem; max-width: 560px; }
+  .gold-line {
+    width: 48px; height: 2px; background: var(--gold);
+    margin: 20px 0 40px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 30px; border-radius: var(--radius);
+    font-size: 0.88rem; font-weight: 600;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    cursor: pointer; border: none; transition: all var(--transition);
+  }
+  .btn-primary {
+    background: var(--gold); color: #0D1B2A;
+  }
+  .btn-primary:hover { background: var(--gold-lt); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.35); color: #0D1B2A; }
+  .btn-outline {
+    background: transparent; color: var(--gold);
+    border: 1.5px solid var(--gold);
+  }
+  .btn-outline:hover { background: var(--gold); color: #0D1B2A; transform: translateY(-2px); }
+
+  /* ── Nav ──────────────────────────────────────────────────────────── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 0 24px;
+    background: rgba(13,27,42,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+    transition: all var(--transition);
+  }
+  .nav-brand {
+    font-family: var(--font-display); font-size: 1.3rem; font-weight: 700;
+    color: var(--gold); letter-spacing: 0.02em;
+  }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a {
+    font-size: 0.78rem; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: #C5D0D8; transition: color var(--transition);
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-right { display: flex; align-items: center; gap: 16px; }
+  #darkToggle {
+    background: none; border: 1.5px solid rgba(201,168,76,0.4);
+    color: var(--gold); width: 36px; height: 36px; border-radius: 50%;
+    cursor: pointer; font-size: 0.95rem; display: flex;
+    align-items: center; justify-content: center;
+    transition: all var(--transition);
+  }
+  #darkToggle:hover { background: var(--gold); color: #0D1B2A; }
+  .hamburger { display: none; background: none; border: none; cursor: pointer; color: var(--gold); font-size: 1.4rem; }
+  .mobile-menu {
+    display: none; position: fixed; top: 64px; left: 0; right: 0;
+    background: rgba(13,27,42,0.98); backdrop-filter: blur(12px);
+    z-index: 99; padding: 20px 24px 30px; flex-direction: column; gap: 20px;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-size: 1rem; color: #C5D0D8; font-weight: 500;
+    padding: 8px 0; border-bottom: 1px solid rgba(201,168,76,0.1);
+  }
+
+  /* ── Hero ─────────────────────────────────────────────────────────── */
+  #hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0D1B2A 0%, #1E2D3D 50%, #0D1B2A 100%);
+    display: flex; align-items: center;
+    padding-top: 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  #hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(201,168,76,0.08) 0%, transparent 70%);
+  }
+  .hero-grid {
+    display: grid; grid-template-columns: 1fr 420px; gap: 60px;
+    align-items: center; padding: 80px 0;
+    position: relative; z-index: 1;
+  }
+  .hero-eyebrow {
+    font-size: 0.75rem; font-weight: 600; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 16px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .hero-eyebrow::before {
+    content: ''; width: 32px; height: 1px; background: var(--gold);
+  }
+  .hero-name {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 600; color: #FFFFFF;
+    line-height: 1.0; margin-bottom: 16px;
+  }
+  .hero-name span { color: var(--gold); }
+  .hero-title {
+    font-size: 1.15rem; color: rgba(255,255,255,0.65);
+    font-weight: 300; margin-bottom: 10px;
+    letter-spacing: 0.02em;
+  }
+  .hero-loc { font-size: 0.85rem; color: var(--gold); margin-bottom: 36px; }
+  .hero-loc::before { content: '📍 '; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-photo-wrap {
+    position: relative;
+  }
+  .hero-photo-frame {
+    position: relative;
+    border: 2px solid var(--gold);
+    border-radius: 4px;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    max-height: 520px;
+  }
+  .hero-photo-frame img {
+    width: 100%; height: 100%; object-fit: cover; object-position: top;
+    filter: grayscale(20%);
+  }
+  .hero-photo-frame::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(13,27,42,0.5) 0%, transparent 50%);
+  }
+  .hero-badge {
+    position: absolute; bottom: -1px; right: -1px;
+    background: var(--gold); color: #0D1B2A;
+    padding: 10px 18px; font-size: 0.72rem;
+    font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+  }
+  .hero-corner {
+    position: absolute; top: -12px; left: -12px;
+    width: 60px; height: 60px;
+    border-top: 2px solid var(--gold);
+    border-left: 2px solid var(--gold);
+  }
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 1px; background: rgba(201,168,76,0.15);
+    margin-top: 48px; border: 1px solid rgba(201,168,76,0.15);
+    border-radius: var(--radius);
+  }
+  .hero-stat {
+    background: rgba(13,27,42,0.8); padding: 20px 16px; text-align: center;
+  }
+  .hero-stat-num {
+    font-family: var(--font-display); font-size: 2rem; font-weight: 700;
+    color: var(--gold); display: block;
+  }
+  .hero-stat-label { font-size: 0.72rem; color: rgba(255,255,255,0.5); letter-spacing: 0.08em; }
+
+  /* ── Section Spacing ──────────────────────────────────────────────── */
+  section { padding: 96px 0; }
+
+  /* ── About ────────────────────────────────────────────────────────── */
+  #about { background: var(--surface); }
+  .about-grid { display: grid; grid-template-columns: 340px 1fr; gap: 64px; align-items: start; }
+  .about-photo {
+    position: relative;
+  }
+  .about-photo-main {
+    border-radius: var(--radius); overflow: hidden;
+    border: 1px solid var(--border);
+    aspect-ratio: 4/5;
+  }
+  .about-photo-main img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .about-photo-accent {
+    position: absolute; bottom: -20px; right: -20px;
+    width: 120px; height: 120px;
+    background: var(--gold); border-radius: var(--radius);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 12px;
+  }
+  .about-photo-accent strong {
+    font-family: var(--font-display);
+    font-size: 2.2rem; font-weight: 700; color: #0D1B2A; line-height: 1;
+  }
+  .about-photo-accent span { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; color: rgba(13,27,42,0.75); text-transform: uppercase; }
+  .about-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 32px; }
+  .fact-item { display: flex; flex-direction: column; gap: 2px; }
+  .fact-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+  .fact-value { font-size: 0.9rem; color: var(--deep); }
+  blockquote.about-quote {
+    border-left: 3px solid var(--gold); padding: 16px 24px;
+    margin: 28px 0; background: rgba(201,168,76,0.06);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-family: var(--font-display); font-size: 1.15rem;
+    font-style: italic; color: var(--muted);
+  }
+
+  /* ── Skills ───────────────────────────────────────────────────────── */
+  #skills { background: var(--cream); }
+  .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .skill-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 28px 24px;
+    display: flex; align-items: center; gap: 16px;
+    transition: all var(--transition);
+  }
+  .skill-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--gold); }
+  .skill-icon { font-size: 1.8rem; flex-shrink: 0; }
+  .skill-name { font-weight: 600; font-size: 0.95rem; color: var(--deep); line-height: 1.4; }
+
+  /* ── Experience ───────────────────────────────────────────────────── */
+  #experience { background: var(--surface); }
+  .timeline { position: relative; }
+  .timeline::before {
+    content: ''; position: absolute; left: 18px; top: 0; bottom: 0;
+    width: 1px; background: var(--border);
+  }
+  .tl-item { padding-left: 56px; position: relative; margin-bottom: 48px; }
+  .tl-dot {
+    position: absolute; left: 10px; top: 6px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--cream); border: 2px solid var(--gold);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .tl-dot-inner { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+  .tl-badge {
+    display: inline-block; padding: 3px 12px;
+    background: rgba(201,168,76,0.12); border-radius: 99px;
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em;
+    color: var(--gold); margin-bottom: 8px; text-transform: uppercase;
+  }
+  .tl-role { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; color: var(--deep); margin-bottom: 4px; }
+  .tl-org { font-size: 0.9rem; color: var(--gold); margin-bottom: 12px; }
+  .tl-desc { color: var(--muted); font-size: 0.92rem; line-height: 1.75; }
+
+  /* ── Services ─────────────────────────────────────────────────────── */
+  #services { background: var(--cream); }
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .service-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 32px 28px;
+    transition: all var(--transition);
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--gold); }
+  .service-icon { font-size: 2.2rem; margin-bottom: 18px; }
+  .service-title { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; margin-bottom: 12px; color: var(--deep); }
+  .service-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.75; }
+
+  /* ── Certifications ───────────────────────────────────────────────── */
+  #certifications { background: #0D1B2A; }
+  #certifications .section-title { color: #FFFFFF; }
+  #certifications .section-sub { color: rgba(255,255,255,0.5); }
+  #certifications .tag { color: var(--gold); }
+  .certs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .cert-card {
+    border: 1px solid rgba(201,168,76,0.2); border-radius: var(--radius);
+    padding: 28px 24px; transition: all var(--transition);
+    background: rgba(255,255,255,0.03);
+  }
+  .cert-card:hover { background: rgba(201,168,76,0.07); border-color: var(--gold); transform: translateY(-3px); }
+  .cert-year { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 8px; }
+  .cert-title { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: #FFFFFF; margin-bottom: 8px; }
+  .cert-org { font-size: 0.82rem; color: rgba(255,255,255,0.45); }
+
+  /* ── Testimonials ─────────────────────────────────────────────────── */
+  #testimonials { background: var(--surface); }
+  .testi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .testi-card {
+    background: var(--cream); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 32px 28px;
+    position: relative;
+  }
+  .testi-quote-icon {
+    font-size: 3rem; color: var(--gold); opacity: 0.25;
+    position: absolute; top: 20px; right: 24px;
+    font-family: var(--font-display); line-height: 1;
+  }
+  .testi-text { font-family: var(--font-display); font-style: italic; font-size: 1.05rem; color: var(--deep); margin-bottom: 20px; line-height: 1.7; }
+  .testi-author { font-weight: 600; font-size: 0.88rem; color: var(--deep); }
+  .testi-role { font-size: 0.78rem; color: var(--muted); }
+  .testi-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 16px; }
+
+  /* ── Blog ─────────────────────────────────────────────────────────── */
+  #blog { background: var(--cream); }
+  .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .blog-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); overflow: hidden;
+    transition: all var(--transition);
+  }
+  .blog-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .blog-img { aspect-ratio: 16/9; overflow: hidden; }
+  .blog-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+  .blog-card:hover .blog-img img { transform: scale(1.06); }
+  .blog-content { padding: 24px; }
+  .blog-cat { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+  .blog-title { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; color: var(--deep); margin-bottom: 10px; line-height: 1.4; }
+  .blog-excerpt { font-size: 0.85rem; color: var(--muted); line-height: 1.7; margin-bottom: 16px; }
+  .blog-meta { font-size: 0.75rem; color: var(--subtle); }
+
+  /* ── Contact ──────────────────────────────────────────────────────── */
+  #contact { background: var(--surface); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; }
+  .contact-info-item { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 28px; }
+  .contact-icon {
+    width: 44px; height: 44px; border-radius: var(--radius);
+    background: rgba(201,168,76,0.1); border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; flex-shrink: 0;
+  }
+  .contact-info-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+  .contact-info-val { font-size: 0.92rem; color: var(--deep); }
+  .contact-form { display: grid; gap: 16px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .form-input, .form-textarea {
+    padding: 13px 16px; border-radius: var(--radius);
+    border: 1px solid var(--border); background: var(--cream);
+    color: var(--deep); font-family: var(--font-body); font-size: 0.9rem;
+    transition: all var(--transition); outline: none;
+  }
+  .form-input:focus, .form-textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,168,76,0.1); }
+  .form-textarea { resize: vertical; min-height: 120px; }
+  .social-links { display: flex; gap: 12px; margin-top: 32px; }
+  .social-btn {
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 1.5px solid var(--border); display: flex;
+    align-items: center; justify-content: center;
+    color: var(--muted); font-size: 1rem;
+    transition: all var(--transition);
+  }
+  .social-btn:hover { background: var(--gold); border-color: var(--gold); color: #0D1B2A; }
+
+  /* ── Resume CTA ───────────────────────────────────────────────────── */
+  #resume-cta {
+    background: linear-gradient(135deg, #0D1B2A 0%, #1E2D3D 100%);
+    text-align: center; padding: 80px 0;
+  }
+  #resume-cta .section-title { color: #FFFFFF; }
+  #resume-cta .section-sub { color: rgba(255,255,255,0.55); max-width: 520px; margin: 0 auto 32px; }
+  #resume-cta .gold-line { margin: 20px auto 40px; }
+
+  /* ── Footer ───────────────────────────────────────────────────────── */
+  footer {
+    background: #070F18; padding: 40px 0 24px;
+    border-top: 1px solid rgba(201,168,76,0.12);
+  }
+  .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+  .footer-brand { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--gold); margin-bottom: 12px; }
+  .footer-tagline { font-size: 0.85rem; color: rgba(255,255,255,0.4); line-height: 1.7; }
+  .footer-heading { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 16px; }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-links a { font-size: 0.85rem; color: rgba(255,255,255,0.5); transition: color var(--transition); }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+  .footer-copy { font-size: 0.78rem; color: rgba(255,255,255,0.3); }
+  .footer-social { display: flex; gap: 12px; }
+  .footer-soc-btn {
+    width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.12);
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.4); font-size: 0.85rem;
+    transition: all var(--transition);
+  }
+  .footer-soc-btn:hover { background: var(--gold); border-color: var(--gold); color: #0D1B2A; }
+
+  /* ── Scroll Reveal ────────────────────────────────────────────────── */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ── Progress Bar ─────────────────────────────────────────────────── */
+  #progress { position: fixed; top: 64px; left: 0; right: 0; height: 2px; background: var(--gold); transform-origin: left; transform: scaleX(0); z-index: 99; transition: transform 0.1s linear; }
+
+  /* ── Responsive ───────────────────────────────────────────────────── */
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-photo-wrap { max-width: 300px; margin: 0 auto; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-photo { max-width: 280px; }
+    .about-photo-accent { display: none; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .certs-grid { grid-template-columns: 1fr 1fr; }
+    .blog-grid { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+    .nav-links { display: none; }
+    .hamburger { display: block; }
+    .testi-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 64px 0; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr; }
+    .certs-grid { grid-template-columns: 1fr; }
+    .blog-grid { grid-template-columns: 1fr; }
+    .hero-stats { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .about-facts { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; }
+    * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div id="progress"></div>
+
+<!-- Navigation -->
+<nav>
+  <a class="nav-brand" href="#hero">Ahmed Assen</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button id="darkToggle" title="Toggle dark mode" aria-label="Toggle dark mode">☀</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#services">Services</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#blog">Blog</a>
+  <a href="#events">Events</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-eyebrow">Deputy Director · Energy &amp; Infrastructure</div>
+        <h1 class="hero-name">Ahmed<br><span>Assen</span><br>Muhie</h1>
+        <p class="hero-title">Deputy Director of Energy &amp; Infrastructure<br>Advisory Board Member · GCATRED</p>
+        <p class="hero-loc">Addis Ababa, Ethiopia</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          <a href="#experience" class="btn btn-outline">View Resume</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">20+</span>
+            <span class="hero-stat-label">Years Experience</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">5+</span>
+            <span class="hero-stat-label">Countries</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">53</span>
+            <span class="hero-stat-label">Years Young</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-frame">
+          <div class="hero-corner"></div>
+          <img src="https://www.gcatred.org/wp-content/uploads/2025/10/SSS-7-01.jpg" alt="Ahmed Assen Muhie" onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoWISt1ANJmyuPSOIyC7-38MygxMocsDltfhCKxqF7KhEtbtcXOkm8WBk&s=10'">
+          <div class="hero-badge">M.A. TEFL · GCATRED</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── About ─────────────────────────────────────────────────── -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid reveal">
+      <div class="about-photo">
+        <div class="about-photo-main">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnv_o5upErLnTRPTl4vfdj6bNUmIvqA5QtcFDsAi9wuBsUSEUsgHcO8eb0&s=10" alt="Ahmed Assen Muhie Profile" style="object-fit:contain; object-position:center; background:#f0ebe0;" onerror="this.src='https://www.gcatred.org/wp-content/uploads/2025/10/SSS-7-01.jpg'">
+        </div>
+        <div class="about-photo-accent">
+          <strong>53</strong>
+          <span>Years of Wisdom</span>
+        </div>
+        <div class="about-facts" style="margin-top: 50px;">
+          <div class="fact-item"><span class="fact-label">Born</span><span class="fact-value">June 14, 1972</span></div>
+          <div class="fact-item"><span class="fact-label">Origin</span><span class="fact-value">Wollo, Ethiopia</span></div>
+          <div class="fact-item"><span class="fact-label">Education</span><span class="fact-value">M.A. TEFL</span></div>
+          <div class="fact-item"><span class="fact-label">Website</span><span class="fact-value"><a href="https://profile.ahmedassen.com">profile.ahmedassen.com</a></span></div>
+          <div class="fact-item"><span class="fact-label">Phone</span><span class="fact-value">+251 91 435 5095</span></div>
+          <div class="fact-item"><span class="fact-label">Family</span><span class="fact-value">3 children</span></div>
+        </div>
+      </div>
+      <div>
+        <span class="tag">About Me</span>
+        <h2 class="section-title">Strategic Leader.<br>African Development Champion.</h2>
+        <div class="gold-line"></div>
+        <p style="color:var(--muted); margin-bottom:18px; font-size:0.95rem;">Ahmed Assen Muhie is a dynamic professional with an M.A. in Teaching English as a Foreign Language (TEFL), bringing extensive expertise across education, public administration, and business development to every role he undertakes.</p>
+        <blockquote class="about-quote">"Deeply passionate about lifelong learning and innovation — resolute in spearheading economic transformation, capacity building, and community empowerment through visionary leadership."</blockquote>
+        <p style="color:var(--muted); margin-bottom:18px; font-size:0.95rem;">As a Member of the Advisory Board Council for the Global Chamber on African Trade, Rights and Economic Development (GCATRED), Ahmed champions sustainable trade, investment, and economic cooperation throughout Africa. His global perspective has been honed through active participation in prestigious international forums in Turkey, Indonesia, Dubai, Saudi Arabia, and South Africa.</p>
+        <p style="color:var(--muted); font-size:0.95rem;">Born in Wollo, Legehida, Wushat, Ethiopia, he is a devoted family man — father to two daughters and one son — who seamlessly integrates personal values with professional excellence to inspire positive change.</p>
+        <div style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap;">
+          <a href="#contact" class="btn btn-primary">Work Together</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Skills ─────────────────────────────────────────────────── -->
+<section id="skills">
+  <div class="container">
+    <span class="tag">Expertise</span>
+    <h2 class="section-title">Skills &amp; Competencies</h2>
+    <p class="section-sub">A multi-disciplinary toolkit built over two decades of leadership, commerce, and strategic advisory work across Ethiopia and Africa.</p>
+    <div class="gold-line"></div>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <div class="skill-icon">💼</div>
+        <div class="skill-name">Business Promotion &amp; Investment Attraction</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📣</div>
+        <div class="skill-name">Public Relations &amp; Marketing</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🎯</div>
+        <div class="skill-name">Strategic Leadership &amp; Operations</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🤝</div>
+        <div class="skill-name">Networking &amp; Stakeholder Engagement</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🌍</div>
+        <div class="skill-name">Economic Development &amp; Tourism Promotion</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🏛️</div>
+        <div class="skill-name">Government Administration &amp; Policy</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <div class="skill-name">Strategic Planning</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🎓</div>
+        <div class="skill-name">Education &amp; Capacity Development</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Experience ─────────────────────────────────────────────── -->
+<section id="experience">
+  <div class="container">
+    <span class="tag">Career</span>
+    <h2 class="section-title">Professional Experience</h2>
+    <p class="section-sub">Over 20 years of service across government institutions, chambers of commerce, and international advisory boards.</p>
+    <div class="gold-line"></div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+        <span class="tl-badge">Current</span>
+        <div class="tl-role">Advisory Board Council Member</div>
+        <div class="tl-org">Global Chamber on African Trade, Rights and Economic Development (GCATRED) · Africa</div>
+        <div class="tl-desc">Provides strategic guidance on initiatives propelling sustainable trade, investment, and economic cooperation across Africa. Contributes to high-impact partnership building and sustainable development strategies resulting in enhanced opportunities for African economies.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+        <span class="tl-badge">Current</span>
+        <div class="tl-role">Board Chairman</div>
+        <div class="tl-org">National Investors Platform Ethiopia (NIPE) · Addis Ababa, Ethiopia</div>
+        <div class="tl-desc">Steers the organization toward excellence in promoting investment opportunities and bolstering national investors, with a focus on innovative economic development. Drives collaborative initiatives that have significantly advanced Ethiopia's growth trajectory.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+        <span class="tl-badge">Current</span>
+        <div class="tl-role">Deputy CEO &amp; Public Relations Lead</div>
+        <div class="tl-org">Smart4Ethiopia Trading PLC · Addis Ababa, Ethiopia</div>
+        <div class="tl-desc">Oversees critical daily operations and executes strategic planning to ensure organizational resilience and growth. Strengthens public relations to forge deeper client and partner connections, contributing to expansive business development and revenue enhancement.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+        <span class="tl-badge">Previous · 2023</span>
+        <div class="tl-role">Secretary-General</div>
+        <div class="tl-org">Chamber of Commerce, Ethiopia</div>
+        <div class="tl-desc">Led transformative efforts in advancing commerce, sectoral associations, and economic policies. Played a key role in sustainable development projects and international collaborations yielding long-term benefits for Ethiopia's commercial landscape.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+        <span class="tl-badge">Previous</span>
+        <div class="tl-role">Secretary-General</div>
+        <div class="tl-org">Chamber of Commerce &amp; Sectoral Association – Kombolcha Town · South Wollo, Ethiopia</div>
+        <div class="tl-desc">Delivered exceptional leadership in local commerce and sectoral associations, implementing strategies that boosted regional economic vitality.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+        <span class="tl-badge">Previous</span>
+        <div class="tl-role">Secretary-General</div>
+        <div class="tl-org">Mekelle Chamber of Commerce &amp; Sectoral Associations · Mekelle, Ethiopia</div>
+        <div class="tl-desc">Advanced regional commerce and associations through targeted initiatives, enhancing operational frameworks and stakeholder involvement.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+        <span class="tl-badge">20+ Years</span>
+        <div class="tl-role">Various Senior Government Positions</div>
+        <div class="tl-org">Ethiopian Government Institutions · Ethiopia</div>
+        <div class="tl-desc">Occupied multiple high-level roles emphasizing public administration, commerce, and regional development, consistently delivering policies that promoted national progress across Amhara Chamber of Commerce, Dessie Chamber of Commerce, and other institutions.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Services ───────────────────────────────────────────────── -->
+<section id="services">
+  <div class="container">
+    <span class="tag">What I Offer</span>
+    <h2 class="section-title">Services</h2>
+    <p class="section-sub">Comprehensive consultancy spanning business strategy, trade facilitation, and institutional leadership across Ethiopia and Africa.</p>
+    <div class="gold-line"></div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon">🌍</div>
+        <div class="service-title">Trade &amp; Investment Advisory</div>
+        <div class="service-desc">Strategic guidance on cross-border trade, investment attraction, and economic partnerships across Africa. Aligning opportunities with global best practices to maximize impact.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📣</div>
+        <div class="service-title">Public Relations &amp; Brand Strategy</div>
+        <div class="service-desc">Crafting compelling narratives that elevate institutional reputation, build stakeholder trust, and strengthen relationships with government and private sector partners.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏛️</div>
+        <div class="service-title">Government &amp; Policy Consulting</div>
+        <div class="service-desc">Expert navigation of policy landscapes to support administrative excellence, commerce development, and institutional reform across Ethiopian government bodies.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎯</div>
+        <div class="service-title">Strategic Planning &amp; Leadership</div>
+        <div class="service-desc">Forward-thinking strategic roadmaps aligned with long-term organizational and national development goals, with measurable outcomes and accountability frameworks.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🤝</div>
+        <div class="service-title">Stakeholder &amp; Partnership Development</div>
+        <div class="service-desc">Building influential networks that bridge chambers of commerce, investor platforms, and international forums to create sustainable collaborative ecosystems.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎓</div>
+        <div class="service-title">Education &amp; Capacity Building</div>
+        <div class="service-desc">Designing and delivering targeted educational programs and workshops that enhance institutional capability, leadership skills, and workforce development.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Certifications ─────────────────────────────────────────── -->
+<section id="certifications">
+  <div class="container">
+    <span class="tag">Credentials</span>
+    <h2 class="section-title">Education &amp; Certifications</h2>
+    <p class="section-sub">Academic foundations and professional credentials that underpin decades of impactful work.</p>
+    <div class="gold-line"></div>
+    <div class="certs-grid reveal">
+      <div class="cert-card">
+        <div class="cert-year">ACADEMIC · MA</div>
+        <div class="cert-title">M.A. in Teaching English as a Foreign Language</div>
+        <div class="cert-org">TEFL — Graduate Degree · Ethiopia</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-year">INTERNATIONAL</div>
+        <div class="cert-title">Global Chamber African Trade Advisory</div>
+        <div class="cert-org">GCATRED — Advisory Board Member</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-year">LEADERSHIP</div>
+        <div class="cert-title">Board Chairmanship — Investors Platform</div>
+        <div class="cert-org">National Investors Platform Ethiopia (NIPE)</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-year">FORUMS</div>
+        <div class="cert-title">International Trade &amp; Development Conferences</div>
+        <div class="cert-org">Turkey · Indonesia · Dubai · Saudi Arabia · South Africa</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-year">PUBLIC ADMIN</div>
+        <div class="cert-title">20+ Years Government Administration</div>
+        <div class="cert-org">Ethiopian Government Institutions</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-year">COMMERCE</div>
+        <div class="cert-title">Chamber of Commerce Leadership</div>
+        <div class="cert-org">Multiple Regional Chambers — Ethiopia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Testimonials ───────────────────────────────────────────── -->
+<section id="testimonials">
+  <div class="container">
+    <span class="tag">Testimonials</span>
+    <h2 class="section-title">What Leaders Say</h2>
+    <p class="section-sub">Voices from partners, colleagues, and institutions Ahmed has served with distinction.</p>
+    <div class="gold-line"></div>
+    <div class="testi-grid reveal">
+      <div class="testi-card">
+        <div class="testi-quote-icon">&ldquo;</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">Ahmed's understanding of African trade dynamics and his ability to build bridges between governments and private investors is unparalleled. His strategic guidance has been instrumental in advancing GCATRED's mission across the continent.</div>
+        <div class="testi-author">Senior Partner, GCATRED</div>
+        <div class="testi-role">Global Chamber on African Trade, Rights &amp; Economic Development</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote-icon">&ldquo;</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">As Board Chairman of NIPE, Ahmed has transformed how we engage with both domestic and international investors. His visionary leadership and deep institutional knowledge have placed Ethiopia's investment landscape on a new trajectory.</div>
+        <div class="testi-author">Executive Member</div>
+        <div class="testi-role">National Investors Platform Ethiopia (NIPE)</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote-icon">&ldquo;</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">Ahmed's tenure as Secretary-General elevated our chamber to a nationally recognized voice for commerce policy. His relationships with government officials and his diplomacy in sensitive negotiations set a standard we still aspire to.</div>
+        <div class="testi-author">Former Deputy Director</div>
+        <div class="testi-role">Chamber of Commerce, Ethiopia</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-quote-icon">&ldquo;</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">Working with Ahmed on regional development initiatives in South Wollo was an education in itself. He brings equal measures of vision, empathy, and execution — rare qualities in any leader, extraordinary in combination.</div>
+        <div class="testi-author">Regional Development Officer</div>
+        <div class="testi-role">Amhara Region, Ethiopia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Blog ───────────────────────────────────────────────────── -->
+<section id="blog">
+  <div class="container">
+    <span class="tag">Insights</span>
+    <h2 class="section-title">Articles &amp; Blog</h2>
+    <p class="section-sub">Perspectives on African trade, Ethiopian development, and leadership in the 21st century.</p>
+    <div class="gold-line"></div>
+    <div class="blog-grid reveal">
+      <div class="blog-card">
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80" alt="African Trade Discussion" onerror="this.style.background='linear-gradient(135deg,#1E2D3D,#0D1B2A)'"></div>
+        <div class="blog-content">
+          <div class="blog-cat">African Trade</div>
+          <div class="blog-title">Unlocking the AfCFTA: Ethiopia's Strategic Position in Continental Free Trade</div>
+          <div class="blog-excerpt">How Ethiopia's geographic centrality and institutional frameworks position it as a gateway for intra-African commerce under the African Continental Free Trade Area agreement.</div>
+          <div class="blog-meta">June 2025 · 8 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img" style="position:relative; overflow:hidden; aspect-ratio:16/9; background:#0D1B2A;">
+          <!-- Ethiopia trade data visualization -->
+          <svg viewBox="0 0 600 338" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="600" height="338" fill="#0D1B2A"/>
+            <!-- Grid lines -->
+            <line x1="60" y1="20" x2="60" y2="280" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+            <line x1="60" y1="280" x2="570" y2="280" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+            <line x1="60" y1="220" x2="570" y2="220" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="60" y1="160" x2="570" y2="160" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="60" y1="100" x2="570" y2="100" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="60" y1="40" x2="570" y2="40" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4,4"/>
+            <!-- Y-axis labels -->
+            <text x="50" y="284" fill="rgba(255,255,255,0.35)" font-size="10" text-anchor="end">0</text>
+            <text x="50" y="224" fill="rgba(255,255,255,0.35)" font-size="10" text-anchor="end">2B</text>
+            <text x="50" y="164" fill="rgba(255,255,255,0.35)" font-size="10" text-anchor="end">4B</text>
+            <text x="50" y="104" fill="rgba(255,255,255,0.35)" font-size="10" text-anchor="end">6B</text>
+            <text x="50" y="44" fill="rgba(255,255,255,0.35)" font-size="10" text-anchor="end">8B</text>
+            <!-- Bars: FDI inflows Ethiopia USD -->
+            <rect x="80" y="230" width="40" height="50" fill="rgba(201,168,76,0.25)" rx="2"/>
+            <rect x="155" y="210" width="40" height="70" fill="rgba(201,168,76,0.35)" rx="2"/>
+            <rect x="230" y="185" width="40" height="95" fill="rgba(201,168,76,0.45)" rx="2"/>
+            <rect x="305" y="155" width="40" height="125" fill="rgba(201,168,76,0.6)" rx="2"/>
+            <rect x="380" y="125" width="40" height="155" fill="rgba(201,168,76,0.75)" rx="2"/>
+            <rect x="455" y="95" width="40" height="185" fill="#C9A84C" rx="2"/>
+            <!-- X axis labels -->
+            <text x="100" y="297" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">2019</text>
+            <text x="175" y="297" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">2020</text>
+            <text x="250" y="297" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">2021</text>
+            <text x="325" y="297" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">2022</text>
+            <text x="400" y="297" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">2023</text>
+            <text x="475" y="297" fill="rgba(255,255,255,0.4)" font-size="10" text-anchor="middle">2024</text>
+            <!-- Title -->
+            <text x="315" y="320" fill="rgba(255,255,255,0.25)" font-size="9" text-anchor="middle" font-family="sans-serif">Ethiopia FDI Inflows (USD Billions)</text>
+            <text x="315" y="18" fill="#C9A84C" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">📈 Investment Growth Trajectory</text>
+          </svg>
+        </div>
+        <div class="blog-content">
+          <div class="blog-cat">Investment</div>
+          <div class="blog-title">Building Investor Confidence: Lessons from Two Decades in Ethiopian Commerce</div>
+          <div class="blog-excerpt">Practical insights on what it takes to attract and retain foreign and domestic investment in Ethiopia — from regulatory clarity to stakeholder trust-building.</div>
+          <div class="blog-meta">April 2025 · 6 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80" alt="Leadership" onerror="this.style.background='linear-gradient(135deg,#1E2D3D,#0D1B2A)'"></div>
+        <div class="blog-content">
+          <div class="blog-cat">Leadership</div>
+          <div class="blog-title">The Secretary-General's Toolkit: Navigating Commerce Policy at the Regional Level</div>
+          <div class="blog-excerpt">Reflections on leading chambers of commerce in Ethiopia's diverse regions — balancing national policy directives with the lived realities of local business communities.</div>
+          <div class="blog-meta">February 2025 · 7 min read</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Events Attended ────────────────────────────────────────── -->
+<section id="events">
+  <div class="container">
+    <span class="tag">Global Presence</span>
+    <h2 class="section-title">Events Attended</h2>
+    <p class="section-sub">International forums, conferences, and official engagements Ahmed has represented Ethiopia and Africa across the globe.</p>
+    <div class="gold-line"></div>
+
+    <!-- Event Cards loaded from PHP / localStorage -->
+    <div class="events-grid" id="eventsGrid">
+      <!-- Placeholder shown before any events are added -->
+      <div class="event-empty" id="eventEmpty">
+        <div style="font-size:3rem; margin-bottom:12px;">🌐</div>
+        <p style="color:var(--muted); font-size:0.95rem;">Events will appear here once submitted below or loaded from the server.</p>
+      </div>
+    </div>
+
+    <!-- Add Event Form -->
+    <div class="event-form-wrap reveal">
+      <div class="event-form-header">
+        <span class="tag">Add New Event</span>
+        <h3 style="font-family:var(--font-display); font-size:1.6rem; color:var(--deep); margin-top:4px;">Submit an Event</h3>
+      </div>
+      <div id="eventFormMsg" style="display:none; padding:12px 18px; border-radius:4px; font-size:0.88rem; margin-bottom:16px;"></div>
+      <div class="event-form-grid">
+        <div class="form-group">
+          <label class="form-label">Event Name *</label>
+          <input id="ev-name" class="form-input" type="text" placeholder="e.g. African Trade Summit 2024">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Country *</label>
+          <input id="ev-country" class="form-input" type="text" placeholder="e.g. South Africa">
+        </div>
+        <div class="form-group">
+          <label class="form-label">City / Venue</label>
+          <input id="ev-city" class="form-input" type="text" placeholder="e.g. Johannesburg, ICC">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Date *</label>
+          <input id="ev-date" class="form-input" type="text" placeholder="e.g. March 14–16, 2024">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Role / Capacity *</label>
+          <input id="ev-role" class="form-input" type="text" placeholder="e.g. Keynote Speaker, Delegate, Panelist">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Organizer</label>
+          <input id="ev-org" class="form-input" type="text" placeholder="e.g. African Union, GCATRED">
+        </div>
+        <div class="form-group" style="grid-column:1/-1;">
+          <label class="form-label">Description</label>
+          <textarea id="ev-desc" class="form-textarea" style="min-height:90px;" placeholder="Brief summary of the event and your contribution…"></textarea>
+        </div>
+        <div class="form-group" style="grid-column:1/-1;">
+          <label class="form-label">Event Photos (up to 6)</label>
+          <div class="file-drop-zone" id="fileDropZone">
+            <div class="file-drop-icon">📷</div>
+            <div class="file-drop-text">Drag &amp; drop photos here, or <label for="ev-photos" style="color:var(--gold); cursor:pointer; text-decoration:underline;">browse</label></div>
+            <div class="file-drop-sub">JPG, PNG, WEBP · Max 5MB each · Up to 6 photos</div>
+            <input id="ev-photos" type="file" accept="image/*" multiple style="display:none;" onchange="handleFileSelect(this.files)">
+          </div>
+          <div class="photo-preview-grid" id="photoPreview"></div>
+        </div>
+      </div>
+      <button class="btn btn-primary" style="margin-top:8px;" onclick="submitEvent()">➕ Add Event to Portfolio</button>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* ── Events Section ─────────────────────────────────────────── */
+  #events { background: var(--cream); }
+  .events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 28px; margin-bottom: 56px;
+  }
+  .event-empty {
+    grid-column: 1/-1; text-align: center;
+    padding: 48px 24px; border: 2px dashed var(--border);
+    border-radius: var(--radius);
+  }
+  .event-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); overflow: hidden;
+    transition: all var(--transition);
+  }
+  .event-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--gold); }
+  .event-photos-strip {
+    display: grid; height: 200px; overflow: hidden;
+  }
+  .event-photos-strip.count-1 { grid-template-columns: 1fr; }
+  .event-photos-strip.count-2 { grid-template-columns: 1fr 1fr; }
+  .event-photos-strip.count-3 { grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; }
+  .event-photos-strip.count-3 img:first-child { grid-row: 1/3; }
+  .event-photos-strip.count-4,
+  .event-photos-strip.count-5,
+  .event-photos-strip.count-6 { grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; }
+  .event-photos-strip img {
+    width: 100%; height: 100%; object-fit: cover;
+    border-right: 2px solid var(--cream);
+    border-bottom: 2px solid var(--cream);
+    transition: transform 0.5s ease;
+  }
+  .event-card:hover .event-photos-strip img { transform: scale(1.04); }
+  .event-no-photo {
+    height: 200px; background: linear-gradient(135deg, #0D1B2A, #1E2D3D);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem;
+  }
+  .event-body { padding: 22px 24px; }
+  .event-meta-row {
+    display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;
+  }
+  .event-badge {
+    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 3px 10px;
+    border-radius: 99px; background: rgba(201,168,76,0.12);
+    color: var(--gold); border: 1px solid rgba(201,168,76,0.25);
+  }
+  .event-title {
+    font-family: var(--font-display); font-size: 1.2rem; font-weight: 600;
+    color: var(--deep); margin-bottom: 6px; line-height: 1.3;
+  }
+  .event-role {
+    font-size: 0.8rem; font-weight: 600; color: var(--gold);
+    text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;
+  }
+  .event-desc { font-size: 0.86rem; color: var(--muted); line-height: 1.7; }
+  .event-footer {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 12px 24px; border-top: 1px solid var(--border);
+    font-size: 0.75rem; color: var(--subtle);
+  }
+
+  /* ── Event Form ─────────────────────────────────────────────── */
+  .event-form-wrap {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 36px 40px;
+  }
+  .event-form-header { margin-bottom: 28px; }
+  .event-form-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  }
+  .file-drop-zone {
+    border: 2px dashed rgba(201,168,76,0.35); border-radius: var(--radius);
+    padding: 32px 24px; text-align: center; cursor: pointer;
+    transition: all var(--transition); background: rgba(201,168,76,0.03);
+  }
+  .file-drop-zone.dragover { border-color: var(--gold); background: rgba(201,168,76,0.08); }
+  .file-drop-icon { font-size: 2.2rem; margin-bottom: 8px; }
+  .file-drop-text { font-size: 0.9rem; color: var(--muted); margin-bottom: 4px; }
+  .file-drop-sub { font-size: 0.75rem; color: var(--subtle); }
+  .photo-preview-grid {
+    display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px;
+  }
+  .photo-thumb {
+    width: 80px; height: 80px; border-radius: var(--radius);
+    object-fit: cover; border: 2px solid var(--border);
+    position: relative;
+  }
+  .photo-thumb-wrap { position: relative; display: inline-block; }
+  .photo-remove {
+    position: absolute; top: -6px; right: -6px;
+    width: 20px; height: 20px; border-radius: 50%;
+    background: #c0392b; color: #fff; border: none;
+    font-size: 0.7rem; cursor: pointer; display: flex;
+    align-items: center; justify-content: center; line-height: 1;
+  }
+  @media (max-width: 700px) {
+    .event-form-grid { grid-template-columns: 1fr; }
+    .event-form-wrap { padding: 24px 20px; }
+  }
+</style>
+
+<!-- ── Resume CTA ─────────────────────────────────────────────── -->
+<section id="resume-cta">
+  <div class="container">
+    <span class="tag">Curriculum Vitae</span>
+    <h2 class="section-title">Download Full Resume</h2>
+    <p class="section-sub">A comprehensive overview of Ahmed's two-decade career in public administration, commerce, and international economic advisory.</p>
+    <div class="gold-line"></div>
+    <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+      <a href="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/Ahmed_Assen_Muhie_Portfolio.pdf" download="Ahmed_Assen_Muhie_CV.pdf" class="btn btn-primary">📄 Download Full CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <span class="tag">Get in Touch</span>
+    <h2 class="section-title">Contact Ahmed</h2>
+    <p class="section-sub">Available for advisory engagements, speaking opportunities, strategic partnerships, and consultancy across business development and public administration.</p>
+    <div class="gold-line"></div>
+    <div class="contact-grid reveal">
+      <div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-info-label">Location</div>
+            <div class="contact-info-val">Addis Ababa, Ethiopia</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-info-label">Phone</div>
+            <div class="contact-info-val">+251 91 435 5095</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">🌐</div>
+          <div>
+            <div class="contact-info-label">Website</div>
+            <div class="contact-info-val"><a href="https://profile.ahmedassen.com">profile.ahmedassen.com</a></div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-info-label">Email</div>
+            <div class="contact-info-val"><a href="mailto:abekri99@gmail.com" style="color:var(--gold);">abekri99@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">🏢</div>
+          <div>
+            <div class="contact-info-label">Organization</div>
+            <div class="contact-info-val">GCATRED Advisory Board · NIPE Chairman · Smart4Ethiopia</div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/ahmed-assen-muhie-0838b973" target="_blank" class="social-btn" title="LinkedIn" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/19932KeKMG/" target="_blank" class="social-btn" title="Facebook" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://t.me/+251914355095" target="_blank" class="social-btn" title="Telegram" aria-label="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .126 4.14l3.7 1.27 1.57 4.95a1.125 1.125 0 0 0 1.913.325l2.26-2.607 4.337 3.17a2.25 2.25 0 0 0 3.468-1.46l2.25-14.25a2.25 2.25 0 0 0-2.102-2.253zm-1.484 2.157l-2.07 13.104-4.494-3.285-2.664 3.073-1.44-4.542L18.66 6.84l-9.98 6.53-3.133-1.075z"/></svg>
+          </a>
+          <a href="https://wa.me/251914355095" target="_blank" class="social-btn" title="WhatsApp" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+          <a href="mailto:abekri99@gmail.com" class="social-btn" title="Email" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">First Name</label>
+              <input id="f-first" class="form-input" type="text" placeholder="Your first name">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name</label>
+              <input id="f-last" class="form-input" type="text" placeholder="Your last name">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input id="f-email" class="form-input" type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject</label>
+            <input id="f-subject" class="form-input" type="text" placeholder="Advisory engagement, speaking, partnership…">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea id="f-message" class="form-textarea" placeholder="Tell Ahmed about your project or enquiry…"></textarea>
+          </div>
+          <button class="btn btn-primary" style="width:100%; justify-content:center;" onclick="handleSend()">Send Message →</button>
+          <div id="formMsg" style="display:none; padding:12px 16px; border-radius:4px; font-size:0.88rem; text-align:center;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Ahmed Assen Muhie</div>
+        <div class="footer-tagline">Advisory Board Member · GCATRED<br>Board Chairman · NIPE<br>Deputy CEO · Smart4Ethiopia Trading PLC<br>Addis Ababa, Ethiopia</div>
+      </div>
+      <div>
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Connect</div>
+        <ul class="footer-links">
+          <li><a href="https://profile.ahmedassen.com">profile.ahmedassen.com</a></li>
+          <li><a href="tel:+251914355095">+251 91 435 5095</a></li>
+          <li><a href="#">LinkedIn Profile</a></li>
+          <li><a href="#">GCATRED Page</a></li>
+          <li><a href="#">NIPE Ethiopia</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Ahmed Assen Muhie. All rights reserved.</div>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/ahmed-assen-muhie-0838b973" target="_blank" class="footer-soc-btn" aria-label="LinkedIn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://www.facebook.com/share/19932KeKMG/" target="_blank" class="footer-soc-btn" aria-label="Facebook">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://t.me/+251914355095" target="_blank" class="footer-soc-btn" aria-label="Telegram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a2.25 2.25 0 0 0 .126 4.14l3.7 1.27 1.57 4.95a1.125 1.125 0 0 0 1.913.325l2.26-2.607 4.337 3.17a2.25 2.25 0 0 0 3.468-1.46l2.25-14.25a2.25 2.25 0 0 0-2.102-2.253zm-1.484 2.157l-2.07 13.104-4.494-3.285-2.664 3.073-1.44-4.542L18.66 6.84l-9.98 6.53-3.133-1.075z"/></svg>
+        </a>
+        <a href="https://wa.me/251914355095" target="_blank" class="footer-soc-btn" aria-label="WhatsApp">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        </a>
+        <a href="mailto:abekri99@gmail.com" class="footer-soc-btn" aria-label="Email">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Dark mode toggle
+  const toggle = document.getElementById('darkToggle');
+  const html = document.documentElement;
+  toggle.addEventListener('click', () => {
+    const isDark = html.getAttribute('data-theme') === 'dark';
+    html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    toggle.textContent = isDark ? '☀' : '🌙';
+  });
+
+  // Hamburger menu
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  });
+  document.querySelectorAll('.mobile-menu a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+  });
+
+  // Scroll progress
+  window.addEventListener('scroll', () => {
+    const prog = document.getElementById('progress');
+    const scrolled = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+    prog.style.transform = `scaleX(${scrolled})`;
+  });
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }});
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Contact form
+  function handleSend() {
+    const first   = document.getElementById('f-first').value.trim();
+    const last    = document.getElementById('f-last').value.trim();
+    const email   = document.getElementById('f-email').value.trim();
+    const subject = document.getElementById('f-subject').value.trim();
+    const message = document.getElementById('f-message').value.trim();
+
+    const msg = document.getElementById('formMsg');
+
+    if (!first || !email || !message) {
+      msg.style.display = 'block';
+      msg.style.background = 'rgba(220,50,50,0.08)';
+      msg.style.border = '1px solid rgba(220,50,50,0.3)';
+      msg.style.color = '#c0392b';
+      msg.textContent = '⚠ Please fill in at least your name, email, and message.';
+      setTimeout(() => { msg.style.display = 'none'; }, 4000);
+      return;
+    }
+
+    const fullName  = [first, last].filter(Boolean).join(' ');
+    const subjectLine = encodeURIComponent(subject || 'Portfolio Enquiry from ' + fullName);
+    const body = encodeURIComponent(
+      'Name: ' + fullName + '\n' +
+      'Email: ' + email + '\n\n' +
+      message
+    );
+
+    // Opens Gmail compose window addressed to Ahmed
+    window.open('https://mail.google.com/mail/?view=cm&fs=1&to=abekri99@gmail.com&su=' + subjectLine + '&body=' + body, '_blank');
+
+    msg.style.display = 'block';
+    msg.style.background = 'rgba(201,168,76,0.1)';
+    msg.style.border = '1px solid rgba(201,168,76,0.3)';
+    msg.style.color = 'var(--gold)';
+    msg.textContent = '✓ Gmail opened! Your message is ready to send.';
+    setTimeout(() => { msg.style.display = 'none'; }, 5000);
+  }
+
+  // ── Events System ─────────────────────────────────────────────
+  let selectedFiles = [];
+
+  // Drag & drop
+  const dropZone = document.getElementById('fileDropZone');
+  if (dropZone) {
+    dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+    dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+    dropZone.addEventListener('drop', e => {
+      e.preventDefault(); dropZone.classList.remove('dragover');
+      handleFileSelect(e.dataTransfer.files);
+    });
+    dropZone.addEventListener('click', () => document.getElementById('ev-photos').click());
+  }
+
+  function handleFileSelect(files) {
+    const allowed = [...files].filter(f => f.type.startsWith('image/') && f.size <= 5*1024*1024);
+    const total = selectedFiles.length + allowed.length;
+    if (total > 6) { alert('Maximum 6 photos per event.'); return; }
+    allowed.forEach(f => selectedFiles.push(f));
+    renderPhotoPreview();
+  }
+
+  function renderPhotoPreview() {
+    const preview = document.getElementById('photoPreview');
+    preview.innerHTML = '';
+    selectedFiles.forEach((f, i) => {
+      const url = URL.createObjectURL(f);
+      const wrap = document.createElement('div');
+      wrap.className = 'photo-thumb-wrap';
+      wrap.innerHTML = `<img src="${url}" class="photo-thumb" alt="Preview">
+        <button class="photo-remove" onclick="removePhoto(${i})">✕</button>`;
+      preview.appendChild(wrap);
+    });
+  }
+
+  function removePhoto(i) {
+    selectedFiles.splice(i, 1);
+    renderPhotoPreview();
+  }
+
+  function submitEvent() {
+    const name    = document.getElementById('ev-name').value.trim();
+    const country = document.getElementById('ev-country').value.trim();
+    const date    = document.getElementById('ev-date').value.trim();
+    const role    = document.getElementById('ev-role').value.trim();
+    const city    = document.getElementById('ev-city').value.trim();
+    const org     = document.getElementById('ev-org').value.trim();
+    const desc    = document.getElementById('ev-desc').value.trim();
+    const msgEl   = document.getElementById('eventFormMsg');
+
+    if (!name || !country || !date || !role) {
+      msgEl.style.display = 'block';
+      msgEl.style.cssText = 'display:block;padding:12px 18px;border-radius:4px;font-size:.88rem;margin-bottom:16px;background:rgba(192,57,43,0.08);border:1px solid rgba(192,57,43,0.3);color:#c0392b;';
+      msgEl.textContent = '⚠ Please fill in Event Name, Country, Date, and Role.';
+      setTimeout(() => msgEl.style.display = 'none', 4000);
+      return;
+    }
+
+    // Build photo URLs for preview (client-side)
+    const photoUrls = selectedFiles.map(f => URL.createObjectURL(f));
+
+    // Upload to PHP backend
+    const formData = new FormData();
+    formData.append('event_name', name);
+    formData.append('country', country);
+    formData.append('city', city);
+    formData.append('date', date);
+    formData.append('role', role);
+    formData.append('organizer', org);
+    formData.append('description', desc);
+    selectedFiles.forEach((f, i) => formData.append(`photos[]`, f));
+
+    fetch('upload_event.php', { method: 'POST', body: formData })
+      .then(r => r.json())
+      .then(data => {
+        if (data.success) {
+          addEventCard({ name, country, city, date, role, org, desc, photos: data.photos || photoUrls });
+          resetEventForm();
+          msgEl.style.cssText = 'display:block;padding:12px 18px;border-radius:4px;font-size:.88rem;margin-bottom:16px;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);color:#C9A84C;';
+          msgEl.textContent = '✓ Event added to your portfolio!';
+          setTimeout(() => msgEl.style.display = 'none', 4000);
+        } else {
+          throw new Error(data.message || 'Server error');
+        }
+      })
+      .catch(() => {
+        // Fallback: show locally without server
+        addEventCard({ name, country, city, date, role, org, desc, photos: photoUrls });
+        resetEventForm();
+        msgEl.style.cssText = 'display:block;padding:12px 18px;border-radius:4px;font-size:.88rem;margin-bottom:16px;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.3);color:#C9A84C;';
+        msgEl.textContent = '✓ Event added! (Note: upload.php not connected — photos shown locally only.)';
+        setTimeout(() => msgEl.style.display = 'none', 5000);
+      });
+  }
+
+  function addEventCard({ name, country, city, date, role, org, desc, photos }) {
+    const grid = document.getElementById('eventsGrid');
+    const empty = document.getElementById('eventEmpty');
+    if (empty) empty.remove();
+
+    const card = document.createElement('div');
+    card.className = 'event-card reveal';
+
+    let photoHtml = '';
+    if (photos && photos.length > 0) {
+      const cls = `count-${Math.min(photos.length, 6)}`;
+      const imgs = photos.slice(0, 6).map(p => `<img src="${p}" alt="${name}">`).join('');
+      photoHtml = `<div class="event-photos-strip ${cls}">${imgs}</div>`;
+    } else {
+      photoHtml = `<div class="event-no-photo">🌐</div>`;
+    }
+
+    card.innerHTML = `
+      ${photoHtml}
+      <div class="event-body">
+        <div class="event-meta-row">
+          <span class="event-badge">🌍 ${country}</span>
+          ${city ? `<span class="event-badge">📍 ${city}</span>` : ''}
+          ${org  ? `<span class="event-badge">🏛 ${org}</span>`  : ''}
+        </div>
+        <div class="event-title">${name}</div>
+        <div class="event-role">${role}</div>
+        ${desc ? `<div class="event-desc">${desc}</div>` : ''}
+      </div>
+      <div class="event-footer">
+        <span>📅 ${date}</span>
+        <span>${photos ? photos.length : 0} photo${photos && photos.length !== 1 ? 's' : ''}</span>
+      </div>`;
+
+    grid.appendChild(card);
+    setTimeout(() => card.classList.add('visible'), 50);
+  }
+
+  function resetEventForm() {
+    ['ev-name','ev-country','ev-city','ev-date','ev-role','ev-org','ev-desc'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.value = '';
+    });
+    selectedFiles = [];
+    document.getElementById('photoPreview').innerHTML = '';
+  }
+
+  function loadEventsFromServer() {
+    fetch('upload_event.php?action=list')
+      .then(r => r.json())
+      .then(data => {
+        if (data.events && data.events.length > 0) {
+          const grid = document.getElementById('eventsGrid');
+          const empty = document.getElementById('eventEmpty');
+          if (empty) empty.remove();
+          grid.innerHTML = '';
+          data.events.forEach(ev => addEventCard(ev));
+        }
+      })
+      .catch(() => {}); // silently fail if PHP not available
+  }
+
+  // Try to load events on page start
+  window.addEventListener('DOMContentLoaded', () => setTimeout(loadEventsFromServer, 300));
+
+  // ── Smooth active nav highlighting ────────────────────────────
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 80) current = s.id; });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--gold)' : '';
+    });
+  });
+</script>
+</body>
+</html>
